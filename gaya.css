@@ -1,0 +1,6 @@
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+.gradasi-biru {
+    background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+}
